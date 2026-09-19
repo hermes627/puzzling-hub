@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <script src="script.js"></script>
+        <title>Tools</title>
+    </head>
+    <body class="body">
+        <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Hermes' Puzzling Hub</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#puzzling-content" aria-controls="puzzling-content" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="puzzling-content">
+                    <div class="navbar-nav">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link active" aria-current="page" href="tools.html">Tools</a>
+                        <a class="nav-link" href="recommendations.html">Puzzle recommendations</a>
+                        <a class="nav-link" href="tips.html">Tips and glossary</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <button type="button" id="theme-btn" class="button">Change theme</button>
+
+        <hr>
+
+        <h1 class="elements">
+            Helpful tools
+        </h1>
+
+        <hr>
+
+        <p class="elements">
+            Please select the type of tool that you want:
+        </p>
+
+        <div class="d-flex justify-content-center">
+            <div class="dropdown">
+                <button class="btn bs-button dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="tool-button">
+                    Select the type of tool
+                </button>
+
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" id="images">Images</a></li>
+                    <li><a class="dropdown-item" id="links">Links</a></li>
+                    <li><a class="dropdown-item" id="word-finders">Word finders</a></li>
+                    <li><a class="dropdown-item" id="ciphers">Ciphers</a></li>
+                    <li><a class="dropdown-item" id="anagrams">Anagrams</a></li>
+                    <li><a class="dropdown-item" id="audio">Audio</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" id="default">Select the type of tool</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="images-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">RiddlImg</td>
+                    <td class="table-change">With this tool, you can check all sorts of interesting things in images and gifs, like metadata, individual gif frames, hidden content, etc. You can choose to select an image with an url or by uploading a file.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://thestringharmony.com/riddlimg/">https://thestringharmony.com/riddlimg/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">GIMP</td>
+                    <td class="table-change">A program that allows you to make all sorts of modifications to images, like photoshop but free.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.gimp.org/downloads/">https://www.gimp.org/downloads/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">JOutguess</td>
+                    <td class="table-change">Steganography decoding tool for OutGuess'd images.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://cyber.meme.tips/joutguess/">https://cyber.meme.tips/joutguess/</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="links-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">Link Identifier</td>
+                    <td class="table-change">Insert in the search bar a link pattern (like the patterns that appear after the ?v= in a youtube video!) and it will automatically check if it is valid and, if it is, build the valid URL.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://a4x.me/tools/link/">https://a4x.me/tools/link/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Roblox Id Scanner</td>
+                    <td class="table-change">Exactly what you think. You know those long strings of numbers in a Roblox link? This creates all possible types of URLs with the id you pass to it. Unfortunately, it doesn't check whether it is a valid URL or not.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://invalidsntx.github.io/roblox-id-scanner/">https://invalidsntx.github.io/roblox-id-scanner/</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="word-finders-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">Word Finder By Letter Position</td>
+                    <td class="table-change">If you have a partial completion of a word, put the letters in the positions you have! There <b>is</b> a limit of 14 letters to input (and a limit of 15 letters for the answers), but it is still pretty good!</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.thewordfinder.com/wordlist/at-position/">https://www.thewordfinder.com/wordlist/at-position/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Qat</td>
+                    <td class="table-change">This tool uses regex expressions to find words in a word database of your choice (the Union database is a union of all the other databases, so it is massive and may be hard to look for the word you are looking for).</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.quinapalus.com/cgi-bin/qat">https://www.quinapalus.com/cgi-bin/qat</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">The Free Dictionary</td>
+                    <td class="table-change">There is a functionality of this dictionary of searching for words that start with/end with/contain "string of characters", check below the search bar! It isn't like the Word Finder By Letter Position, because you can't choose the positions, but the words' length don't have the same limit, going much higher.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.thefreedictionary.com/">https://www.thefreedictionary.com/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Phonetic Word Search</td>
+                    <td class="table-change">With this you can search for words using their IPA writing (only works for english).</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.rhymedesk.com/phonemes">https://www.rhymedesk.com/phonemes</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Acronym Finder</td>
+                    <td class="table-change">You can search the definitions of any acronym that you find!</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.acronymfinder.com/">https://www.acronymfinder.com/</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="ciphers-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">dCode</td>
+                    <td class="table-change">Probably the most well-known site for deciphering encrypted text and searching for ciphers. Always check here for ciphers first.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.dcode.fr/en">https://www.dcode.fr/en</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">DECIPHER Symbols List</td>
+                    <td class="table-change">Have a symbol cipher, tried finding it on dCode, but didn't find it? See if you can identify it here!</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://decipher.wiki/symbols-list">https://decipher.wiki/symbols-list</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Boxentriq</td>
+                    <td class="table-change">dCode with some additions. There could be things here that you hadn't found in dCode, and it is always good to have lots of references when decoding.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.boxentriq.com/">https://www.boxentriq.com/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">CacheSleuth</td>
+                    <td class="table-change">dCode with geocaching. Also has some stuff dCode might not have.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.cachesleuth.com/">https://www.cachesleuth.com/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">DECIPHER AES Decoder</td>
+                    <td class="table-change">Decrypt any AES encrypted ciphertext with this tool!</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://decipher.wiki/aes-decryption">https://decipher.wiki/aes-decryption</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="anagrams-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">Internet Anagram Server / I, Rearrangement Servant</td>
+                    <td class="table-change">Powerful anagram searcher, not very good when trying to look for a phrase though. Still, very good tool nonetheless!</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://wordsmith.org/anagram/">https://wordsmith.org/anagram/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">Inge's Anagram Generator</td>
+                    <td class="table-change">Loads a lot more words and has a separate section for more than one word.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://ingesanagram.com/">https://ingesanagram.com/</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="table table-dark table-hover table-bordered w-100 border-secondary table-change" id="audio-table" style="display:none">
+            <thead>
+                <tr>
+                    <th scope="col" class="table-change">Name</th>
+                    <th scope="col" class="table-change">Description</th>
+                    <th scope="col" class="table-change">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table-change">Audacity</td>
+                    <td class="table-change">Most well-known computer program for audio editing and visualizing. You can view the spectrograms of audios, change the speed and the pitch, reverse, inverse, etc.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://www.audacityteam.org/download/">https://www.audacityteam.org/download/</a></td>
+                </tr>
+                <tr>
+                    <td class="table-change">DECIPHER SSTV Decoder</td>
+                    <td class="table-change">Decrypt audio you think could be an SSTV encrypted image.</td>
+                    <td class="table-change"><a target="_blank" rel="noopener noreferrer" href="https://decipher.wiki/sstv">https://decipher.wiki/sstv</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

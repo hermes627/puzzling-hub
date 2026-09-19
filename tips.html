@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <script src="script.js"></script>
+        <title>Tips</title>
+    </head>
+    <body class="body">
+        <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Hermes' Puzzling Hub</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#puzzling-content" aria-controls="puzzling-content" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="puzzling-content">
+                    <div class="navbar-nav">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="tools.html">Tools</a>
+                        <a class="nav-link" href="recommendations.html">Puzzle recommendations</a>
+                        <a class="nav-link active" aria-current="page" href="tips.html">Tips and glossary</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <button type="button" id="theme-btn" class="button">Change theme</button>
+
+        <hr>
+
+        <h1 class="elements">Tips to help you solve puzzles more easily.</h1>
+
+        <hr>
+
+        <div class="accordion" id="tips-accordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cryptography-and-ciphers" aria-expanded="false" aria-controls="cryptography-and-ciphers">
+                        Cryptography & Ciphers
+                    </button>
+                </h2>
+                <div id="cryptography-and-ciphers" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>Caesar/shift ciphers, Substitution ciphers, Vigenère</h3>
+                            <p>
+                                These types of ciphers are characterized by a matching between two alphabets, a base alphabet and an encryption alphabet, where the encryption alphabet for caesar/shift is just the base one shifted n letters to the left/right, for substitution the encryption alphabet is an alphabet chosen by the creator of the puzzle, and vigenère encrypts text by shifting each letter using a different Caesar cipher alphabet determined by a repeating keyword. You can spot these ciphers when you find a blob of text that has no apparent meaning and is linked to a number, alphabet, or word, for each respective cipher.
+                            </p>
+
+                            <hr>
+
+                            <h3>Base64, Binary, Hexadecimal, ASCII decoding</h3>
+                            <p>
+                                Types of ciphers that use base conversion to encrypt text. Spotting these is fairly easy: Base64 encrypted texts normally end in an = symbol if it needs to be padded (because the encrypted text needs to have the length be a multiple of 4) and uses characters A-Z, a-z, 0-9, + and /. Binary uses characters 0 and 1 in groups of 7 or 8 characters (if ASCII encrypted) or any amount (if not ASCII encrypted). Hexadecimal uses characters 0-9 and A-F. ASCII encoding can be done with decimal (base 10), binary, hexadecimal or octal (base 8) and is decrypted using the ASCII table.
+                            </p>
+
+                            <hr>
+
+                            <h3>Morse code</h3>
+                            <p>
+                                Cipher caracterized by two symbols/sounds, a short (represented in text as a .) and a long (represented as a -). By writting down these symbols/sounds and paying attention to the spaces between them, each group of symbols will decrypt into a specific letter according to the morse code alphabet. Recognizing this cipher is pretty straightforward, so sometimes puzzle creators might try to hide it in a clever way, so always be attentive!
+                            </p>
+
+                            <hr>
+
+                            <h3>Steganography (hidden messages in images/audio)</h3>
+                            <p>
+                                These are a quite common type of encryption relating to the file's metadata and/or characters at the end of the file in text form. Most commonly for audio you might try to search for the spectrogram, as it might show an image of a clue/solution. For images, it gets a bit complicated, but always look in the metadata first!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#logic-and-reasoning" aria-expanded="false" aria-controls="logic-and-reasoning">
+                        Logic & Reasoning
+                    </button>
+                </h2>
+                <div id="logic-and-reasoning" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>Pattern recognition</h3>
+                            <p>
+                                Often times, puzzle creators won't just give you a cipher in its usual form, like binary with 0's and 1's, or morse with . and -, etc. That means you always have to be open minded and look for patterns that might tell you what cipher is actually being used. For example, an 8 x n grid of black and white dots, that probably might be ascii binary. 0's and 1's that don't translate into nothing (ASCII, a1z26 or otherwise) might actually be asking you to switch the 0's for . and 1's for dash (or the opposite) and decrypt with morse! So, always keep an eye on things like that.
+                            </p>
+
+                            <hr>
+
+                            <h3>Process of elimination</h3>
+                            <p>
+                                This is a good practice in the puzzle genre, whereby eliminating ciphers you are sure won't work or going through a logical chain until it isn't valid, then backtracking to the last branch and eliminating that invalid branch, can help you immensely in solving puzzles without confusing you. Always try to find ways to eliminate unnecessary information so that your puzzle solving can occur more swiftly!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#web-specific-puzzles" aria-expanded="false" aria-controls="web-specific-puzzles">
+                        Web-Specific Puzzles
+                    </button>
+                </h2>
+                <div id="web-specific-puzzles" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>Inspecting page source / developer tools</h3>
+                            <p>
+                                In web puzzles, the most common way to hide things not on any images presented is by putting it in a comment in the page source, making some text the same color as the background or make a script that seemingly does nothing, but has some hidden message in its response in the console. When in doubt of where to look, check these first!
+                            </p>
+
+                            <hr>
+
+                            <h3>Checking cookies and URLs</h3>
+                            <p>
+                                When the methods above don't work, don't panic! There might be more hidden in places we often overlook, such as the cookies. You can view a webpage's cookies via the dev tools. Maybe a cookie from the site has an odd name that may be a clue to the next level. You can also check on the network tab in the dev tools to check on all requests and responses made by the website, and maybe one of those (that will probably be specified in the puzzle) has a clue!
+                            </p>
+
+                            <hr>
+
+                            <h3>Reading robots.txt</h3>
+                            <p>
+                                Robots.txt is a file that a lot of sites have (but not obligatory) that dictate how bots access and collect data from the site. Sometimes there might be something hidden there, so it doesn't hurt to check.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wordplay-and-language" aria-expanded="false" aria-controls="wordplay-and-language">
+                        Wordplay & Language
+                    </button>
+                </h2>
+                <div id="wordplay-and-language" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>Cryptics</h3>
+                            <p>
+                                Cryptics are a type of crossword where the inside the clues there is a "definition" part and a "wordplay" part. For example: Lap dancing friend (3). Here, the "definition" part is the word <b>friend</b> and the wordplay part is the rest, where <b>dancing</b> signifies an anagram applied to the word <b>lap</b>. So, with all of this, the answer is pal (anagram of lap and synonym for friend, but it doesn't need to be a synonym!). Always try to first find the "definition" part, as it will help you the most.
+                            </p>
+
+                            <hr>
+
+                            <h3>Rebuses</h3>
+                            <p>
+                                Images that try to convey an idea, often times a well-known saying, by playing with the position of letters, words, et cetera, relative to each other. An example can be found <a href="https://en.wikipedia.org/wiki/Rebus#/media/File:Top_Secret_Rebus_Puzzle.png" target="_blank" rel="noopener noreferrer">here</a>, where the upper instance of the word "secret" is circled, referring then to the "topmost" secret, or the "top secret", which is the answer to this rebus. They don't have to be images, but it is more common for it to be so.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#visual-and-media" aria-expanded="false" aria-controls="visual-and-media">
+                        Visual & Media
+                    </button>
+                </h2>
+                <div id="visual-and-media" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>QR codes and barcodes</h3>
+                            <p>
+                                When you encounter a line of black and white lines, most likely that is some type of barcode, and if it is 2-dimensional, it's probably a QR code. You can simply download them and pass them onto a scanner to get their encrypted data. Their working is quite complicated, but they aren't hard to spot nor decode, so don't worry too much!
+                            </p>
+
+                            <hr>
+
+                            <h3>Audio reversed or slowed down</h3>
+                            <p>
+                                Audio files won't always have a spectrogram with some hidden message, so it could be a case of slowing down or speeding up the audio to listen to some hidden word / phrase.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#general-strategy" aria-expanded="false" aria-controls="general-strategy">
+                        General Strategy
+                    </button>
+                </h2>
+                <div id="general-strategy" class="accordion-collapse collapse" data-bs-parent="#tips-accordion">
+                    <div class="accordion-body">
+                        <div class="scroll">
+                            <h3>Take notes and stay organized</h3>
+                            <p>
+                                I recommend using a notepad app to take note of everything that you deem important (in the case of web puzzles, always take note of all the levels' URLs, they might prove to be extremely important or not later on). This is an important practice if you want to be a better puzzle solver!
+                            </p>
+
+                            <hr>
+
+                            <h3>Look for what seems "out of place"</h3>
+                            <p>
+                                Always pay attention to the strange and weird things that seem that they don't belong, variations in color, et cetera. More often than not these things are clues to help you solve the puzzle at hand left by the puzzle creator, so keep your eyes and your mind open at all times!
+                            </p>
+
+                            <hr>
+
+                            <h3>Don't overthink simple puzzles</h3>
+                            <p>
+                                You will always hit some wall after doing a lot of difficult puzzles and think "How can I solve this? It's impossible!", and that is okay! We are all human, and we tend to overthink things that would otherwise be easy when we are tired or stressed. Always remember to take breaks from time to time and don't overthink puzzles that should be simple!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <p class="elements">
+            If you are a beginner and don't know a lot about puzzling vocabulary, you can check <a href="https://decipher.wiki/dictionary" target="_blank" rel="noopener noreferrer">this glossary</a> to help you in your journey!
+        </p>
+    </body>
+</html>

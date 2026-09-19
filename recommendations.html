@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <script src="script.js"></script>
+        <title>Recommendations</title>
+    </head>
+    <body class="body">
+        <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Hermes' Puzzling Hub</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#puzzling-content" aria-controls="puzzling-content" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="puzzling-content">
+                    <div class="navbar-nav">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="tools.html">Tools</a>
+                        <a class="nav-link active" aria-current="page" href="recommendations.html">Puzzle recommendations</a>
+                        <a class="nav-link" href="tips.html">Tips and glossary</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <button type="button" id="theme-btn" class="button">Change theme</button>
+
+        <hr>
+
+        <h1 class="elements">Cool puzzles that you should try!</h1>
+
+        <hr>
+
+        <p class="elements">The puzzles here are divided between web puzzles (puzzles that you play in a web browser) and puzzle games (actual games that are of the puzzle genre), choose below the type you want to try out!</p>
+
+        <div class="d-flex justify-content-evenly">
+            <button class="btn bs-button" type="button" data-bs-toggle="collapse" data-bs-target="#web-puzzles" aria-expanded="false" aria-controls="web-puzzles">
+                Web puzzles
+            </button>
+            <button class="btn bs-button" type="button" data-bs-toggle="collapse" data-bs-target="#puzzle-games" aria-expanded="false" aria-controls="puzzle-games">
+                Puzzle games
+            </button>
+        </div>
+
+        <hr>
+
+        <div class="accordion" id="selector">
+            <div class="accordion-item no-bg">
+                <div id="web-puzzles" class="collapse" data-bs-parent="#selector">
+                    <div class="row row-cols-2 row-cols-md-4 g-2">
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Notpron
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Probably the most well-known web puzzle in the internet (the title is a lie, beware of the easter eggs). Total of 140 levels.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://notpron.com/notpron/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    WrongHole!
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Greatly inspired by Notpron, this one is a bit harder but still isn't that bad.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://wronghole.net/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Zahada
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Recommended to play on Firefox! This one has some really challenging riddles and also some bonus, can you solve it all?</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://www.mcgov.co.uk/zahadamore.php" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Hakari.io
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">This one is a more tame web puzzle compared to the others, but don't underestimate it! Always pay attention to every detail!</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://www.hakari.io/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    XYZPuzzle
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">XYZPuzzle is another HTML-based puzzle game. It currently has 100+ levels.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://xyzpuzzle.surge.sh/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Énigmapédia
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Welcome to Énigmapédia - yet another online puzzle game based on HTML! Currently there are 50 main levels + 3 secret levels.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://enigmapedia.xyz/index.htm" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Alepheon
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Welcome to Alepheon, just your another typical riddle game! "a stupid riddle with a stupid lore created by a stupid creator"</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://alepheon.neocities.org/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    The String Harmony
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">A web puzzle with physics related puzzles. It currently has 50 main levels, 10 Forbidden levels, and 1 metapuzzle.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://thestringharmony.com/" class="card-link">Try it out</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <p class="elements">If you are interested in more, but none of the ones here interest you, please check <a target="_blank" rel="noopener noreferrer" href="https://enigmatics.org/puzzles/">enigmatics.org</a>!</p>
+                </div>
+            </div>
+
+            <div class="accordion-item no-bg">
+                <div id="puzzle-games" class="collapse" data-bs-parent="#selector">
+                    <div class="row row-cols-2 row-cols-md-4 g-2">
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Chants of Sennaar
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">In this award-winning puzzle adventure game, play as the Traveler on a quest to reunite the Peoples of the Tower. Observe, listen, and decipher ancient languages in a fascinating universe inspired by the Myth of Babel.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/1931770/Chants_of_Sennaar/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Antichamber
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Antichamber is a mind-bending psychological exploration game where nothing can be taken for granted. Discover an Escher-like world where hallways wrap around upon each other, spaces reconfigure themselves, and accomplishing the impossible may just be the only way forward.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/219890/Antichamber/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Linelith
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Solve puzzles embedded in rocks and crystals as you explore a colorful, serene alien asteroid. Discover a few clever twists as you progress in this short and sweet puzzle experience.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/1923790/Linelith/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Lingo
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Lingo is a first person word puzzle game with a large, abstract world to explore. With its epiphany-driven gameplay and impossible geometry, Lingo provides a unique and nonlinear experience.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/1814170/Lingo/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Sensorium
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Sensorium is a small open-world puzzle game about the 5 senses: touch, taste, sight, smell, and hearing.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/1307870/Sensorium/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Return of the Obra Dinn
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Return of the Obra Dinn is a first-person mystery adventure based on exploration and logical deduction. Lost at sea 1803 ~ The good ship Obra Dinn.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    The Talos Principle
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">The Talos Principle is a first-person puzzle game in the tradition of philosophical science fiction. Made by Croteam and written by Tom Jubert (FTL, The Swapper) and Jonas Kyratzes (The Sea Will Claim Everything).</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/257510/The_Talos_Principle/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Terminal Lucidity
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">In a concrete slab beneath the earth, a lone technician is sent for routine maintenance on a network of supercomputers. Each terminal operates on its own hidden rules, and the only way to escape is to learn how to speak their language. Crack the code, unlock the truth.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/4154810/Terminal_Lucidity/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    Understand
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">Understand is an experimental puzzle game about guessing rules. In each level, you have to figure out the rules through trial and error, then draw a line satisfying all rules.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/1299400/Understand/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-bg-dark">
+                                <div class="card-header">
+                                    The Witness
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">You wake up, alone, on a strange island full of puzzles that will challenge and surprise you.</p>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/210970/The_Witness/" class="card-link">Visit steam page</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
